@@ -3,10 +3,10 @@ import SectionHeading from "@/components/SectionHeading";
 
 const contributions = [
   {
-    repo: "Tracer-Cloud/opensre",
-    title: "feat: add the health check fastapi endpoint for hosted deployments",
-    url: "https://github.com/Tracer-Cloud/opensre/pull/340",
-    date: "April 5, 2026",
+    repo: "fedora-infra/anitya",
+    title: "Add pg trigram based typo tolerance and optimized the search of project names",
+    url: "https://github.com/fedora-infra/anitya/pull/2135",
+    date: "Oct 22, 2026",
   },
   {
     repo: "cocoindex-io/cocoindex",
