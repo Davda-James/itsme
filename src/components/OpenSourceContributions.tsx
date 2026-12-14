@@ -3,6 +3,12 @@ import SectionHeading from "@/components/SectionHeading";
 
 const contributions = [
   {
+    repo: "sympy/sympy",
+    title: "fix: interpolation with float points and duplicate nodes",
+    url: "https://github.com/sympy/sympy/pull/31700",
+    date: "Dec 14, 2026"
+  },
+  {
     repo: "fedora-infra/anitya",
     title: "Add pg trigram based typo tolerance and optimized the search of project names",
     url: "https://github.com/fedora-infra/anitya/pull/2135",
@@ -41,12 +47,6 @@ const contributions = [
       "refactor: updated existing tests for split_recursively.rs to be based on public",
     url: "https://github.com/cocoindex-io/cocoindex/pull/1073",
     date: "Oct 1, 2025",
-  },
-  {
-    repo: "cocoindex-io/cocoindex",
-    title: "refactor: refactored functions module in python sdk to subpackage",
-    url: "https://github.com/cocoindex-io/cocoindex/pull/1082",
-    date: "Oct 2, 2025",
   },
   {
     repo: "cocoindex-io/cocoindex",
