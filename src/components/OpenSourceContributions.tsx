@@ -128,7 +128,7 @@ const OpenSourceContributions = () => {
       <div className="mt-6 flex justify-center">
         <Button asChild variant="outline" size="sm">
           <a
-            href="https://github.com/search?q=is%3Apr+author%3ADavda-James+is%3Amerged&type=PullRequests"
+            href="https://davda-james.github.io/oss-prs/"
             target="_blank"
             rel="noopener noreferrer"
           >
